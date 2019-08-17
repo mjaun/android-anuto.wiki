@@ -2,7 +2,7 @@
 There are four classes of defensive tower: Projectile, Laser, Launch and Glue. Upgrading a tower changes the specific type of tower that it is. Enhancing a tower makes it more powerful and reduces its reload time.
 
 ## PROJECTILE TOWERS
-Projectile Towers fire simple slugs. Each slug is capable of damaging only a single enemy. The three projectile towers are:
+Projectile Towers fire simple slugs/bullets. Each slug is capable of damaging only a single enemy. The three projectile towers are:
 
 ### Canon: Pea Shooter
 The Pea Shooter fires a round ball which travels over the enemy force to hit the specific enemy at which it is aimed.
