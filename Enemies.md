@@ -1,12 +1,17 @@
 # THE ENEMY
-You will face five types of enemy in Anuto TD: Soldiers, Runners, Healers, Blobs, and Fliers.
+You will face five types of enemy in Anuto TD: Soldiers, Sprinters, Healers, Blobs, and Fliers.
 
 1. Soldiers have a square shape. They are average in every way.
+Health 300 / Speed 1.0 / Reward 10
 
-2. Runners are triangular in shape. They are weaker than Soldiers, but they are the fastest enemy type.
+2. Sprinters are triangular in shape. They are weaker than Soldiers, but they are the fastest enemy type.
+Health 200 / Speed 3.0 / Reward 15 / Weak against Explosive / Strong against Laser
 
-3. Healers are star shaped. Healers will periodically stop and heal themselves, and nearby enemies. The healing action can be very effective when Healers are closely grouped.
+3. Blobs are the slowest and strongest enemy.
+Health 600 / Speed 0.5 / Reward 20 / Weak against Explosive / Strong against Bullet
 
-4. Blobs are the slowest, and strongest enemy.
+4. Healers are star shaped. Healers will periodically stop and heal themselves and nearby enemies. The healing action can be very effective when Healers are closely grouped.
+Health 400 / Speed 1.2 / Reward 30 / Weak against Laser and Bullet / Special ability: Heals itself and nearby units
 
 5. Fliers are pentagonal enemies. Though Fliers do not touch the ground as they travel along the path, thus they are not affected by glue on the path, and they do not trigger Mines.
+Health 400 / Speed 1.3 / Reward 30 / Weak against Laser and Bullet / Special ability: Air unit; Not affected by glue, does not trigger mines
