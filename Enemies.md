@@ -1,5 +1,6 @@
 # THE ENEMY
-You will face five types of enemy in Anuto TD:
+You will face five types of enemy in Anuto TD.
+Some have weaknesses (a specific type of damage is dealt three times), strengths (a specific type of damage is reduced to 33%) and/or special abilities.
 
 ## Soldiers
 Soldiers have a square shape. They are average in every way.
