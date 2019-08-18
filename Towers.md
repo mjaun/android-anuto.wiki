@@ -20,10 +20,10 @@ Laser Towers fire a concentrated beam of energy. The three Laser Towers are:
 Bzzt Towers fire their beam over the top of the enemy force to hit the specific enemy at which it is aimed.
 
 ### BouncingLaser: Zap
-Zap Towers also fire their beam over the top of the enemy force to hit the specific enemy at which it is aimed. Lasers fired from Zap Towers will "bounce" from the targeted enemy to up to two more enemies, inflicting damage on all three. 
+Zap Towers also fire their beam over the top of the enemy force to hit the specific enemy at which it is aimed. Lasers fired from Zap Towers will "bounce" from the targeted enemy to up to four more enemies, inflicting damage on all of them.
 
 ### StraightLaser: Flash
-Flash Towers fire a concentrated energy beam directly at an enemy target. The beam will inflict damage upon any enemy that it passes through in the way to its intended target. A well placed Flash tower can inflict an unspeakable damage on an enemy crowd.
+Flash Towers fire a concentrated energy beam directly at an enemy target. The beam will inflict damage upon any enemy that it passes through in the way to/through its intended target. A well placed Flash tower can inflict an unspeakable damage on an enemy crowd.
 
 ## LAUNCH TOWERS
 Launch Towers are used to deploy sophisticated explosive devices. Each of these devices is capable of inflicting damage to every enemy within a certain radius from the epicenter of the explosion. The three Launch Towers are:
