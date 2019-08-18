@@ -2,6 +2,8 @@
 You will face five types of enemy in Anuto TD.
 Some have weaknesses (a specific type of damage is dealt three times), strengths (a specific type of damage is reduced to 33%) and/or special abilities.
 
+The health of the enemies will increase while the game progresses. (Actually it increases with the earned credits.) The reward of every killed enemy is increased as well, but slightly less.
+
 ## Soldiers
 Soldiers have a square shape. They are average in every way.
 
