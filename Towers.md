@@ -1,6 +1,8 @@
 # TOWERS
 There are four classes of defensive tower: Projectile, Laser, Launch and Glue. Upgrading a tower changes the specific type of tower that it is. Enhancing a tower makes it more powerful and reduces its reload time.
 
+Hint: Enhancing and upgrading towers is more cost efficient than more towers. 
+
 ## PROJECTILE TOWERS
 Projectile Towers fire simple slugs/bullets. Each slug is capable of damaging only a single enemy. The three projectile towers are:
 
