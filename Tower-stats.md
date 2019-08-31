@@ -1,3 +1,6 @@
+Some numbers calculated based on the source from August 2019.
+
+
 # Bullet
 ## Canon
 stage | cost | total cost | damage | total damage | reload | range |  | damage/time | dps/cost
