@@ -32,7 +32,7 @@ Bzzt Towers fire their beam over the top of the enemy force to hit the specific 
 ### BouncingLaser: Zap
 Zap Towers also fire their beam over the top of the enemy force to hit the specific enemy at which it is aimed. Lasers fired from Zap Towers will "bounce" from the targeted enemy to up to four more enemies, inflicting damage on all of them.
 
-[[Damage 4,300 - 12,164 (*6) / Reload 1.5 - 0.6 / Range 3 - 3.45 | Tower stats]]
+[[Damage 4,300 - 12,164 (*5) / Reload 1.5 - 0.6 / Range 3 - 3.45 | Tower stats]]
 
 ### StraightLaser: Flash
 Flash Towers fire a concentrated energy beam directly at an enemy target. The beam will inflict damage upon any enemy that it passes through in the way to/through its intended target. A well placed Flash tower can inflict an unspeakable damage on an enemy crowd.
