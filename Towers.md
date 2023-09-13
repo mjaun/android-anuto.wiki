@@ -71,6 +71,8 @@ Snot Rocket Towers squirt glue at individual enemies. Snot Rockets are stickier 
 [[Reload 3 / Range 2.5 - 3.3 / Glue 1.2 - 2.4 / Glue time 2.5 | Tower stats]]
 
 ### Teleporter
-Teleporters are not true glue towers, as they do not actually use glue. Instead, Teleporters will capture enemies and teleport them back towards the beginning of the path. Enhanced Teleporters work quicker and teleport further. An enemy unit can only be teleported back once.
+Teleporters are not true glue towers, as they do not actually use glue. Instead, Teleporters will capture enemies and teleport them back towards the beginning of the path. Enhanced Teleporters work quicker and teleport further.
+
+An enemy unit can only be teleported back once. An enemy that has already been teleported has a pink circle in the middle.
 
 [[Reload 5 - 3 / Range 3.5 / Teleportation distance 15 - 35 | Tower stats]]
