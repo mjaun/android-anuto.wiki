@@ -4,6 +4,8 @@ Some have weaknesses (a specific type of damage is dealt three times), strengths
 
 The health of the enemies will increase while the game progresses. (Actually it increases with the earned credits.) The reward of every killed enemy is increased as well, but slightly less.
 
+After an enemy has been teleported by the 3rd evolution of the 500-credit tower, a pink circle will appear in the middle of it. This circle indicates that the enemy can't be teleported again.
+
 ## Soldiers
 Soldiers have a square shape. They are average in every way.
 
