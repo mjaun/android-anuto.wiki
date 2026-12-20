@@ -3,4 +3,5 @@
 1. [[Introduction]]
 2. [[Credits]]
 3. [[Towers]]
-4. [[Enemies]]
+4. [[Tower-stats]]
+5. [[Enemies]]
