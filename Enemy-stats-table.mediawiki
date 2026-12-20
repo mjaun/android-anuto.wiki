@@ -1,0 +1,53 @@
+'''THE ENEMIES'''
+
+{| class = "wikitable sortable"
+|+
+|'''Enemy'''
+|'''Shape'''
+|'''Health'''
+|'''Speed'''
+|'''Reward'''
+|'''Weak against'''
+|'''Strong against'''
+|-
+|Soldier
+|Red square
+|300
+|100%
+|10
+|None
+|None
+|-
+|Sprinter
+|Red triangle
+|200
+|300%
+|15
+|Explosive
+|Laser
+|-
+|Blob
+|Orange splat
+|600
+| 50%
+|20
+|Explosive
+|Bullet
+|-
+|Healer
+|Pink (star)
+|400
+|120%
+|30
+|Laser, Bullet
+|None
+|-
+|Flyer
+|Yellow pentagon
+|400
+|130%
+|30
+|Laser,  Bullet
+|Glue (has no effect), Mines (have no effect)
+|-
+|}
