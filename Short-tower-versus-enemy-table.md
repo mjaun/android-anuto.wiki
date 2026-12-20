@@ -15,3 +15,7 @@ Explosive | ..3   | Rocket Launcher | Blob, Sprinter | Soldier, Healer, Flyer   
 Glue      | 1     | Glue Tower      | -              | Soldier, Sprinter, Blob, Healer          | Flyer
 Glue      | .2    | Glue Gun        | -              | Soldier, Sprinter, Blob, Healer          | Flyer
 Glue ?!   | ..3   | Teleporter      | -              | Soldier, Sprinter, Blob, Healer, ?Flyer? | ?Flyer?
+
+NB: The glue and teleporter weapons do not do damage.  This means they do not earn you credits.
+
+NB: The teleporter will only work once against each enemy.
